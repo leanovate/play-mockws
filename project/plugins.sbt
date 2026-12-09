@@ -2,7 +2,7 @@
 logLevel := Level.Warn
 
 // https://github.com/scoverage/sbt-scoverage/releases
-addSbtPlugin("org.scoverage" % "sbt-scoverage" % "2.4.4")
+addSbtPlugin("org.scoverage" % "sbt-scoverage" % "2.4.5")
 
 // https://github.com/scalameta/scalafmt
 addSbtPlugin("org.scalameta" % "sbt-scalafmt" % "2.6.2")
