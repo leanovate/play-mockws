@@ -39,4 +39,4 @@ jobs:
         run: scripts/validate-code check
 
       - name: Test project
-        run: sbt "+compile; +test"
+        run: sbt --server "+compile; +test"
