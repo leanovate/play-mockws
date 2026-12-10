@@ -19,7 +19,7 @@ runSbt() {
   for task in "$@"; do
     cmd="$cmd; $task"
   done
-  sbt "$cmd" | grep --line-buffered -v 'Resolving \|Generating '
+  sbt --server "$cmd" | grep --line-buffered -v 'Resolving \|Generating '
 }
 
 # Runs code formating validation in the current directory
